@@ -236,7 +236,7 @@
       "day": "day01",
       "slot": "malam",
       "reel": "#2 Anak Anteng Main Tanpa HP",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2026-12-28T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -244,14 +244,17 @@
       "video": "reels/reel02_anak_anteng_tanpa_hp.mp4",
       "thumbnail": "reels/reel02_thumb.png",
       "voiceOver": "Pakai worksheet sesuai umur, anak jadi anteng tanpa layar. Cek link di bio buat ambil template gratis siap cetak ya, Bun!",
-      "caption": "🎨 Anak Anteng Main Tanpa HP! 🌈 #AnakBebasHP #EdukasiAnak #MainTanpaLayar 🌷\nWorksheet sesuai umur, simpel dan siap cetak.\n👇 Cek link di bio untuk ambil sampel gratisnya!"
+      "caption": "🎨 Anak Anteng Main Tanpa HP! 🌈 #AnakBebasHP #EdukasiAnak #MainTanpaLayar 🌷\nWorksheet sesuai umur, simpel dan siap cetak.\n👇 Cek link di bio untuk ambil sampel gratisnya!",
+      "replizScheduleId": "6b30d2dfc33e50c2407f5bd0",
+      "music": "Happy Days — Giulio Cercato",
+      "isShareToFeed": true
     },
     {
       "id": "week1_day02_malam",
       "day": "day02",
       "slot": "malam",
       "reel": "#4 9-in-1 App Sneak-Peek",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2026-12-29T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -259,14 +262,17 @@
       "video": "reels/reel04_9in1_app_sneak_peek.mp4",
       "thumbnail": "reels/reel04_9in1_app_sneak_peek_thumb.png",
       "voiceOver": "Semua pelajaran jadi satu: Genius Kids, Bahasa Arab, Bahasa Indonesia, English, Mandarin, Sains, IPS, Matematika, dan Bahasa Asing. Komen GENIUS buat lihat infonya!",
-      "caption": "🎮 9-in-1 App: 9 Aplikasi Belajar Anak dalam 1 Paket! #EdTech #BelajarSeru #AnakGenius\nBahasa, Sains, IPS, Matematika, sampai cerita interaktif — semuanya ada di sini.\n👉 Cek link di bio untuk lihat detail & paketnya!"
+      "caption": "🎮 9-in-1 App: 9 Aplikasi Belajar Anak dalam 1 Paket! #EdTech #BelajarSeru #AnakGenius\nBahasa, Sains, IPS, Matematika, sampai cerita interaktif — semuanya ada di sini.\n👉 Cek link di bio untuk lihat detail & paketnya!",
+      "replizScheduleId": "6b30d2ecc33e50c2407f621b",
+      "music": "Imagination — Giulio Cercato",
+      "isShareToFeed": true
     },
     {
       "id": "week1_day03_malam",
       "day": "day03",
       "slot": "malam",
       "reel": "#5 Print Worksheet di Rumah (3 Langkah)",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2026-12-30T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -274,14 +280,17 @@
       "video": "reels/reel05_print_worksheet_rumah.mp4",
       "thumbnail": "reels/reel05_print_worksheet_rumah_thumb.png",
       "voiceOver": "Tiga langkah gampang: download, print PDF, tulis nama anak. Gak perlu ke percetakan, cukup kertas A4 dan printer biasa. Komen BAYIKOO buat info tools-nya!",
-      "caption": "🖨️ Cara Print Worksheet di Rumah (3 langkah doang)! #CaraPrint #TutorialWorksheet\nKertas A4 + printer biasa = siap main. 💡\nKomen 'BAYIKOO' kalau mau info tools 25rb-nya."
+      "caption": "🖨️ Cara Print Worksheet di Rumah (3 langkah doang)! #CaraPrint #TutorialWorksheet\nKertas A4 + printer biasa = siap main. 💡\nKomen 'BAYIKOO' kalau mau info tools 25rb-nya.",
+      "replizScheduleId": "6b30d2ecc33e50c2407f620e",
+      "music": "Way To Go — LAVLO",
+      "isShareToFeed": true
     },
     {
       "id": "week1_day04_malam",
       "day": "day04",
       "slot": "malam",
       "reel": "#6 Ide Main Montessori dari Worksheet",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2026-12-31T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -289,14 +298,17 @@
       "video": "reels/reel06_montessori_play_ideas.mp4",
       "thumbnail": "reels/reel06_montessori_play_ideas_thumb.png",
       "voiceOver": "Print, main, dan belajar! Ide aktivitas Montessori sederhana di rumah tanpa alat mahal. Komen GRATIS untuk sampelnya!",
-      "caption": "✨ Ide Main Montessori dari Worksheet! #Montessori #Sensorik #BermainCerdas\nAktivitas sederhana di rumah tanpa alat mahal.\n👇 Komen 'GRATIS' buat coba sampelnya."
+      "caption": "✨ Ide Main Montessori dari Worksheet! #Montessori #Sensorik #BermainCerdas\nAktivitas sederhana di rumah tanpa alat mahal.\n👇 Komen 'GRATIS' buat coba sampelnya.",
+      "replizScheduleId": "6b30d2ece279f59a4238808b",
+      "music": "Coelhinho (Instrumental) — Quincas Moreira",
+      "isShareToFeed": true
     },
     {
       "id": "week1_day05_malam",
       "day": "day05",
       "slot": "malam",
       "reel": "#7 UMKM Reseller Story",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2027-01-01T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -304,14 +316,17 @@
       "video": "reels/reel07_umkm_reseller_story.mp4",
       "thumbnail": "reels/reel07_umkm_reseller_story_thumb.png",
       "voiceOver": "Modal dua puluh lima ribu, jual dua kali sudah balik modal. Gak perlu jago desain, tinggal siapkan dan posting. Komen CUAN buat infonya!",
-      "caption": "💰 Peluang UMKM Reseller — Modal 25rb, Jual 2x Udah Balik Modal! #UMKMReseller #ProdukDigital #IbuProduktif\nGak perlu jago desain, worksheet & file siap posting sudah tersedia.\n👇 Komen 'CUAN' buat info lengkapnya."
+      "caption": "💰 Peluang UMKM Reseller — Modal 25rb, Jual 2x Udah Balik Modal! #UMKMReseller #ProdukDigital #IbuProduktif\nGak perlu jago desain, worksheet & file siap posting sudah tersedia.\n👇 Komen 'CUAN' buat info lengkapnya.",
+      "replizScheduleId": "6b30d2ece279f59a4238805e",
+      "music": "Gotta Go Faster — Kolektivo",
+      "isShareToFeed": true
     },
     {
       "id": "week1_day06_malam",
       "day": "day06",
       "slot": "malam",
       "reel": "#9 Parenting FAQ — Jawab Cepat",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2027-01-02T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -319,14 +334,17 @@
       "video": "reels/reel09_parenting_faq.mp4",
       "thumbnail": "reels/reel09_parenting_faq_thumb.png",
       "voiceOver": "Punya pertanyaan seputar ide main anak tanpa HP? Jawab cepat sesuai umur! Tulis di komentar atau DM lewat link bio ya, Bun.",
-      "caption": "❓ Parenting FAQ — Jawab Cepat! #ParentingTips #TanyaBunda\nIde main aman, sesuai umur, tanpa HP.\nTulis pertanyaan Bunda di komentar atau DM langsung via link bio."
+      "caption": "❓ Parenting FAQ — Jawab Cepat! #ParentingTips #TanyaBunda\nIde main aman, sesuai umur, tanpa HP.\nTulis pertanyaan Bunda di komentar atau DM langsung via link bio.",
+      "replizScheduleId": "6b30d2ecc33e50c2407f6247",
+      "music": "Smile — Giulio Cercato",
+      "isShareToFeed": true
     },
     {
       "id": "week1_day07_malam",
       "day": "day07",
       "slot": "malam",
       "reel": "#12 Worksheet Tema Musiman",
-      "status": "ready",
+      "status": "scheduled",
       "scheduleAt": "2027-01-03T12:30:00.000Z",
       "timeWIB": "19.30",
       "durationSec": 15,
@@ -334,7 +352,10 @@
       "video": "reels/reel12_worksheet_tema_musiman.mp4",
       "thumbnail": "reels/reel12_worksheet_tema_musiman_thumb.png",
       "voiceOver": "Hujan datang, langkah pertama: hitung awan, worksheet tematik baru tiap bulan. Cek link bio.",
-      "caption": "🌧️ Worksheet Tema Musiman — Hujan, Laut, Hewan! #SeasonalActivity #WorksheetTheme\nDownload selalu baru tiap bulan.\n👇 Cek link bio (lynk.id/korokidsid)."
+      "caption": "🌧️ Worksheet Tema Musiman — Hujan, Laut, Hewan! #SeasonalActivity #WorksheetTheme\nDownload selalu baru tiap bulan.\n👇 Cek link bio (lynk.id/korokidsid).",
+      "replizScheduleId": "6b30d2ede279f59a42388091",
+      "music": "Catch Vibes — Kiri T",
+      "isShareToFeed": true
     }
   ]
 }
