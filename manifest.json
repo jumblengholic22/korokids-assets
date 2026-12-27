@@ -229,5 +229,22 @@
         "week1/day07_siang/01_pakai_sendiri_atau_jual_lagi.png"
       ]
     }
+  ],
+  "reels": [
+    {
+      "id": "week1_day01_malam",
+      "day": "day01",
+      "slot": "malam",
+      "reel": "#2 Anak Anteng Main Tanpa HP",
+      "status": "ready",
+      "scheduleAt": "2026-12-28T12:30:00.000Z",
+      "timeWIB": "19.30",
+      "durationSec": 15,
+      "aspect": "9:16",
+      "video": "reels/reel02_anak_anteng_tanpa_hp.mp4",
+      "thumbnail": "reels/reel02_thumb.png",
+      "voiceOver": "Pakai worksheet sesuai umur, anak jadi anteng tanpa layar. Cek link di bio buat ambil template gratis siap cetak ya, Bun!",
+      "caption": "🎨 Anak Anteng Main Tanpa HP! 🌈 #AnakBebasHP #EdukasiAnak #MainTanpaLayar 🌷\nWorksheet sesuai umur, simpel dan siap cetak.\n👇 Cek link di bio untuk ambil sampel gratisnya!"
+    }
   ]
 }
