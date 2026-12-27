@@ -18,7 +18,7 @@ Sehingga tidak perlu add-on **Storage** Repliz dan tidak perlu upload lewat brow
 ## Alur publish
 1. Salin aset siap tayang ke `week< N >/day< NN >_< slot >/` dengan nama file ASCII (tanpa spasi/karakter non-ASCII).
 2. Tambahkan entri di `manifest.json` (`scheduleAt` dalam UTC = WIB − 7 jam).
-3. `git add . && git commit -m "week N: ..." && git push`
+3. `./push.sh` (atau `git add . && git commit -m "week N: ..." && git push`)
 4. Baca URL raw dari manifest, lalu panggil `repliz_create_schedule` (atau `repliz_update_schedule` untuk revisi).
 5. Verifikasi dengan `repliz_list_schedules`.
 
