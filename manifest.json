@@ -1,0 +1,136 @@
+{
+  "repo": "jumblengholic22/korokids-assets",
+  "week": "2026-12-28..2027-01-03",
+  "schedules": [
+    {
+      "id": "week1_day01_pagi",
+      "day": "day01",
+      "slot": "pagi",
+      "type": "album",
+      "scheduleAt": "2026-12-28T01:30:00.000Z",
+      "status": "scheduled",
+      "replizScheduleId": "6b30c191c33e50c240792a2e",
+      "caption": "Banyak Bunda penasaran isi worksheet Korokids seperti apa — ini intipannya! 👀✨\n\nGeser slide buat lihat contoh halaman coloring & aktivitas yang langsung siap cetak di kertas A4.\nMau file lengkap 10 halaman GRATIS buat dicoba di rumah?\n\n👇 Komen \"GRATIS\" atau klik link di bio (lynk.id/korokidsid).\n#korokids #worksheetanak #coloringanak #edukasianak #maintanpahp",
+      "medias": [
+        "week1/day01_pagi/01_Free_Sample_Worksheet_Cover.png",
+        "week1/day01_pagi/02_Gemini_Generated_Image_8vseld8vseld8vse.jpg",
+        "week1/day01_pagi/03_Gemini_Generated_Image_b3o4fdb3o4fdb3o4.jpg",
+        "week1/day01_pagi/04_Gemini_Generated_Image_bsf6fbsf6fbsf6fb.jpg"
+      ]
+    },
+    {
+      "id": "week1_day02_pagi",
+      "day": "day02",
+      "slot": "pagi",
+      "type": "image",
+      "scheduleAt": "2026-12-29T01:30:00.000Z",
+      "status": "pending",
+      "replizScheduleId": null,
+      "caption": "Stok aktivitas anak di rumah bisa habis dalam sehari? Tenang, Bun! 📚\n\nDi paket 9-in-1 Korokids, selain 9 aplikasi belajar interaktif, Bunda juga langsung dapat bonus 1.000+ halaman worksheet & Calistung siap cetak.\nCocok buat dampingin belajar di rumah atau dijual lagi (harga jual min. Rp50.000 sesuai lisensi).\n\n👇 Cek detail lengkapnya di link bio atau komen \"GENIUS\".\n#korokids #worksheetanak #calistung #preschoolactivities #ibuproduktif",
+      "medias": [
+        "week1/day02_pagi/01_Bonus_1.000+_Worksheet_Anak.png"
+      ]
+    },
+    {
+      "id": "week1_day03_pagi",
+      "day": "day03",
+      "slot": "pagi",
+      "type": "album",
+      "scheduleAt": "2026-12-30T01:30:00.000Z",
+      "status": "pending",
+      "replizScheduleId": null,
+      "caption": "Bingung kasih aktivitas apa biar anak nggak bosan pas liburan atau akhir pekan? 🖍️\n\nTinggal print pakai kertas A4 dan printer biasa di rumah — hitam putih pun tetap seru diwarnai & dikerjakan!\nGeser untuk lihat halaman lainnya 👉\n\nKomen \"GRATIS\" kalau mau aku kirim PDF sampelnya lewat DM 📩\n#ideaktivitasanak #worksheetgratis #korokids #belajarsambilbermain #anakantengtanpaHP",
+      "medias": [
+        "week1/day03_pagi/01_Gemini_Generated_Image_e82a4e82a4e82a4e.jpg",
+        "week1/day03_pagi/02_Gemini_Generated_Image_ev6y0dev6y0dev6y.jpg",
+        "week1/day03_pagi/03_Gemini_Generated_Image_foi9njfoi9njfoi9.jpg",
+        "week1/day03_pagi/04_Gemini_Generated_Image_jk1dxmjk1dxmjk1d.jpg"
+      ]
+    },
+    {
+      "id": "week1_day04_pagi",
+      "day": "day04",
+      "slot": "pagi",
+      "type": "image",
+      "scheduleAt": "2026-12-31T01:30:00.000Z",
+      "status": "pending",
+      "replizScheduleId": null,
+      "caption": "Belajar membaca jadi jauh lebih semangat kalau nama anak sendiri yang jadi tokoh ceritanya! ✨📖\n\nIni salah satu bagian favorit di paket 9-in-1 Aplikasi Belajar Anak: cerita interaktif personal sesuai nama & imajinasi si kecil.\nDetail & demo ada di link bio ya, Bun.\n\n👇 Komen \"GENIUS\" biar aku kirim infonya.\n#ceritaanak #literasianak #korokids #aplikasibelajaranak #parentingindonesia",
+      "medias": [
+        "week1/day04_pagi/01_Cerita_Anak_Digital_Interaktif.png"
+      ]
+    },
+    {
+      "id": "week1_day05_pagi",
+      "day": "day05",
+      "slot": "pagi",
+      "type": "album",
+      "scheduleAt": "2027-01-01T01:30:00.000Z",
+      "status": "pending",
+      "replizScheduleId": null,
+      "caption": "Tahun baru, kebiasaan main baru buat si kecil! 🎉🌷\n\nMulai dari 15 menit sehari tanpa HP — cukup selembar worksheet + pensil warna atau krayon.\nSederhana, hemat, dan bisa diulang kapan saja.\n\nMau coba dulu? Komen \"GRATIS\" atau langsung ambil di link bio ya!\n#tahunbaruanak #aktivitasdirumah #korokids #worksheetanak #maintanpahp",
+      "medias": [
+        "week1/day05_pagi/01_Gemini_Generated_Image_k9uw0jk9uw0jk9uw.jpg",
+        "week1/day05_pagi/02_Gemini_Generated_Image_lwrki6lwrki6lwrk.jpg",
+        "week1/day05_pagi/03_Gemini_Generated_Image_maz4prmaz4prmaz4.jpg",
+        "week1/day05_pagi/04_Gemini_Generated_Image_oysw6roysw6roysw.jpg"
+      ]
+    },
+    {
+      "id": "week1_day06_pagi",
+      "day": "day06",
+      "slot": "pagi",
+      "type": "image",
+      "scheduleAt": "2027-01-02T01:30:00.000Z",
+      "status": "pending",
+      "replizScheduleId": null,
+      "caption": "Kenalin kosakata baru lewat permainan seru — Bahasa Indonesia, Inggris, Arab, Mandarin, sampai Bahasa Asing dasar! 🌍🎨\n\nSemua dikemas visual warna-warni yang ramah anak, jadi belajar terasa seperti main game.\nAda di paket 9-in-1 Aplikasi Belajar Anak Korokids.\n\n👇 Cek link bio (lynk.id/korokidsid) untuk lihat paket lengkapnya.\n#belajarbahasaanak #edukasianak #korokids #9in1apps #belajarsambilbermain",
+      "medias": [
+        "week1/day06_pagi/01_Kikos_Colorful_Five-Language_Adventure.png"
+      ]
+    },
+    {
+      "id": "week1_day07_pagi",
+      "day": "day07",
+      "slot": "pagi",
+      "type": "album",
+      "scheduleAt": "2027-01-03T01:30:00.000Z",
+      "status": "pending",
+      "replizScheduleId": null,
+      "caption": "Weekend santai bareng si kecil tanpa drama HP? Ini kumpulan contoh halaman worksheet terakhir minggu ini! 🖍️✨\n\nSimpan dulu post ini buat ide main minggu depan, dan kalau mau file PDF siap cetaknya:\n👉 Komen \"GRATIS\" atau langsung kunjungi link di bio (lynk.id/korokidsid).\n#weekendanak #worksheetprintable #korokids #edukasianak #idebermainanak",
+      "medias": [
+        "week1/day07_pagi/01_Gemini_Generated_Image_rzk9qdrzk9qdrzk9.jpg",
+        "week1/day07_pagi/02_Gemini_Generated_Image_u41ifcu41ifcu41i.jpg",
+        "week1/day07_pagi/03_Gemini_Generated_Image_u8q3ogu8q3ogu8q3.jpg",
+        "week1/day07_pagi/04_Gemini_Generated_Image_uarjqluarjqluarj.jpg",
+        "week1/day07_pagi/05_Gemini_Generated_Image_x2ixanx2ixanx2ix.jpg"
+      ]
+    }
+  ],
+  "story_assets": [
+    {
+      "id": "week1_day02_siang",
+      "timeWIB": "12.30",
+      "note": "Preview + stiker link lynk.id/korokidsid",
+      "medias": [
+        "week1/day02_siang/01_preview.jpg"
+      ]
+    },
+    {
+      "id": "week1_day05_siang",
+      "timeWIB": "12.30",
+      "note": "Stiker link lynk.id/korokidsid",
+      "medias": [
+        "week1/day05_siang/01_9_Aplikasi_Belajar_Anak_Genuis_Kids.png"
+      ]
+    },
+    {
+      "id": "week1_day06_siang",
+      "timeWIB": "12.30",
+      "note": "Teks + polling",
+      "medias": [
+        "week1/day06_siang/01_preview.jpg"
+      ]
+    }
+  ]
+}
